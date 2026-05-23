@@ -1,0 +1,8 @@
+.vs/
+bin/
+bin-int/
+out/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
